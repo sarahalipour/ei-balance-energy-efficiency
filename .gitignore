@@ -1,0 +1,15 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Brian2 code-generation cache
+brian_cache/
+output/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
